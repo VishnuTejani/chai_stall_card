@@ -1,6 +1,4 @@
-# chai_stall_card
 
-:::writing{variant="document" id="82641"}
 # Chai Stall Card
 
 A simple digital menu card for Chai Junction created using Python and Streamlit.
